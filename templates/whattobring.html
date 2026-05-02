@@ -1,0 +1,243 @@
+﻿{% extends 'base.html' %}
+{% load crispy_forms_tags %}
+{% block title %} Contact Us {% endblock %}
+{% load static %}
+{% block breadcrumb %}
+
+<li class="breadcrumb-item"><a href="{% url 'home' %}">Home</a></li>
+
+{% endblock %}
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+{% block content %}
+
+
+<style>
+/* Position text in the left top corner of the page */
+.bg-text {
+  background-color: rgb(0,0,0); /* Fallback color */
+  background-color: rgba(0,0,0, 0.4); /* Black w/opacity/see-through */
+  color: white;
+  font-weight: bold;
+  font-size:40px;
+  /*border: 8px solid #f1f1f1;*/
+  position: fixed;
+  top: 22%;
+  left: 13%;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+  width: 350px;
+  padding: 10px;
+  text-align: center;
+}
+</style>
+
+<div class="bg-text">WHAT TO BRING</div>
+
+
+
+
+<style>
+/****Foundations Styling****/
+p.para3{
+margin: auto;
+text-align:left;
+padding-top: 28px;
+padding-left: 75px;
+padding-right:90px;
+align-self:center;
+pointer-events: auto;
+font-size: 16.5px;
+line-height: 1.9;
+align: center;
+}
+.h3para3{
+padding-top: 50px;
+padding-left: 20px;
+font-size: 20px;
+font-weight: bolder;
+}
+
+h2{
+padding-top: 40px;
+padding-left: 20px;
+font-size: 20px;
+font-weight: bold;
+}
+
+
+.btn {
+  background-color: #ddd;
+  border: 1px solid black;
+  color: black;
+  padding: 16px 32px;
+  text-align: center;
+  font-size: 16px;
+  margin: 4px 2px;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background-color: #01A9DB;
+  color: white;
+  outline: 2px solid #01A9DB;
+  outline-offset: 5px;
+}
+
+#imgcert1{
+padding: 20px;
+}
+
+ul.d{
+font-size: 15px;
+padding-left: 200px;
+padding-top: 15px;
+}
+
+</style>
+
+<div class="row">
+
+	<div class="col-8 bg-white">
+		<div class="row">
+			<!--<h3 class="h3para3"><i>â€œGenesis Sober was created to be a refuge for recovery in a world stricken by addiction.â€</i></h3>-->
+		<h2>Preparing for a Stay in an Inpatient Rehab Center</h2>
+			<p class="para3">
+				In order to secure the safety and comfort of our patient community, Genesis Sober has provided a
+				comprehensive list of what patients should and should not bring to treatment. Any questions as to what
+				is permitted and prohibited can be answered by one of our admissions professionals prior to entry.
+				Please call our staff at <a href="#">(0723) 865-762. </a>
+				Admissions coordinators guide individuals through what is needed prior to admission.
+				They also help families understand the process and what to expect when they arrive at the rehab center.
+				Upon admission, individuals will check their belongings in with a staff member who will confirm that
+				everything is in order. Some things to pack for your stay at Genesis Sober Community include:</p>
+		</div>
+		<br>
+		<hr>
+		<div class="row text-left">
+			<h2>1. Government issued photo I.D. Drivers License, passport or Huduma Number.</h2>
+			<hr>
+			<h2>2. Personal hygiene items such as soap, comb, shampoo, deodorant, shaving kits, toothpaste and toothbrush, tissue papers,
+				feminine hygiene products, etc (Must be alcohol-free). Prohibited hygiene products will be covered below.</h2><hr>
+			<h2>3. Casual and comfortable clothes and shoes. The weather varies year-round, but jackets, sweaters and
+				jumpers are recommended.</h2><hr>
+
+			<h2>4. Miscellaneous items for comfort (favorite pillow, blanket, bedsheets, books, etc.) Blankets are provided
+				at the facility though.</h2>
+
+			<h2>5. Some pocket money for your loved one's monthly/weekly spending allowance(To be handled strictly by
+   				the management. Clients are not allowed to handle any money while at the facility).</h2><hr>
+			<h2>6. All medications if any (in original bottles). Must be pre-approved with prescription. For questions regarding approved medications,
+   				please call our office.</h2>
+			<div>
+			<h2>7. Bathing suit or towel.</h2>
+			</div>
+			<div>
+			<h2>8. Sleepwear, robe and slippers.</h2>
+			</div>
+			<h2>9. Gym/Aerobics apparel and sports shoes(rubbers).</h2><hr>
+
+			<div>
+			<h2>10. Items not to bring</h2>
+			<ul style="font-size: 16.5px;">
+				<li>Any form of drugs or alcohol, including any toiletries that contain alcohol</li>
+				<li>Provocative clothing (including but not limited to: leggings, short shorts, low cut
+					tops, form-fitting or tank tops, strapless or midriff shirts, see through, heels and clothes that
+					promotes sex, drugs, alcohol, violence or offensive messages of any kind.</li>
+				<li>Valuables (including jewelry)</li>
+				<li>Weapons of any kind</li>
+				<li>Addicting or narcotic medications including, but not limited to: Xanax, Valium, Klonopin, and Adderall.</li>
+				<li>Expensive electronics (iPads, Kindles, laptops, etc. excluding cell phones which are held by treatment
+					staff upon admission to our facility) If checked in with the facility, they may be used during specified
+					times, depending on the policy</li>
+			</ul>
+			</div>
+	<h2>NACADA recommends that addiction treatment programs last at least 90 days, and individuals may wish to bring some
+		comfort items from home to personalize their space. Any items that are not allowed may be checked in with a staff
+		member until completion of the program or taken home by a family member.</h2>
+
+	<h2>When families arrive at the rehab center, they will generally be given a tour of the facilities and a copy of
+		the daily schedule. Individuals will be settled into their living quarters, and theyâ€™ll meet staff members.
+		Professionals will often perform a physical, intake mental health assessment, and drug test at this time.
+		At this point, if a person needs to enter into detox, they will do so; otherwise, the individual will say goodbye
+		to loved ones for now and begin to participate in the daily schedule.</h2>
+
+	<h2>While entering rehab is certainly a big adjustment, compassionate and trained staff members are on hand to ensure
+		that the admissions process goes smoothly.</h2>
+
+
+            <div class="container-fluid">
+
+		<P class="para3"></P>
+
+            </div>
+		</div>
+
+
+		<div class="row"></div>
+
+		<hr>
+		<div class="row text-center">
+
+		<p class="para3"></p>
+		</div>
+		<br>
+		<hr>
+		<div class="row">
+
+				<p class="para3"></p>
+
+		</div>
+		<hr>
+
+
+
+	</div>
+
+	<!--Video section
+			<div class="container">
+			<video width="320" height="240" controls autoplay>
+  			<source src="movie.mp4" type="video/mp4">
+			</video>
+			</div>
+			-->
+
+	<div class="col-4 bg-warning" align="center">
+		<div class="row">
+			<h2>TAKE YOUR JOURNEY WITH GENESIS SOBER TODAY</h2>
+		</div>
+		<div class="row">
+			<p style="padding-left:120px;"><a href="{% url 'learnmore' %}"><button class="btn">(+254) 723-865-762</button></a></p><br>
+		</div>
+		<div class="row">
+			<p style="padding-left:150px;"><a href="{% url 'learnmore' %}"><button class="btn">Contact Us</button></a></p><br>
+		</div>
+		<div class="row">
+			<p style="padding-left:120px;"><a href="{% url 'learnmore' %}"><button class="btn">Verify Your Insurance</button></a></p><br>
+		</div>
+		<hr>
+		<div class="row">
+			<h2>EXPERIENCE OUR MEDICATION ASSISTED TREATMENT PROGRAM TODAY</h2>
+			<p style="padding-left:120px;"><a href="{% url 'medicationassisted' %}"><button class="btn">Learn About MAT Now</button></a></p>
+		</div>
+		<hr>
+		<div class="row">
+			<h2>Get Directions to Our Facility</h2>
+			<!--<iframe src="https://www.google.com/maps/d/embed?mid=1hzQawTwjZKK1e7vvkjNprPSdOAg" width="640" height="480"></iframe>-->
+			<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31912.797748385703!2d36.78625794336728!3d-1.0874561095165864!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x182f3130f232d969%3A0xfafcaec7c2726da8!2sGenesis%20Sober%20Community!5e0!3m2!1sen!2ske!4v1572416517340!5m2!1sen!2ske" width="460" height="300" frameborder="4" style="border:4;"  allowfullscreen=""></iframe>
+		</div>
+		<hr>
+		<div class="row">
+			<h3>Adverts Section</h3><br>
+			<img src="{% static 'images/logo/advert7.gif' %}" style="width:500px; height:1028px;"><br>
+			<img src="{% static 'images/logo/advert8.gif' %}" style="width:480px; height:250px;">
+		</div>
+	</div>
+
+</div>
+
+
+
+
+    {% endblock %}
